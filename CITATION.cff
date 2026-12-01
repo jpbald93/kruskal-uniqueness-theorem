@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "A formal proof of Kruskal's uniqueness theorem for three-way tensors"
+type: software
+authors:
+  - family-names: "Bald"
+    given-names: "Josh"
+version: 1.0.0
+date-released: "2026-12-01"
+url: "https://github.com/jpbald93/kruskal-uniqueness-theorem"
+abstract: >-
+  Lean 4 / Mathlib formalisation of Kruskal's identifiability theorem for three-way arrays and its
+  2x2x2 corollary, with a trust gate (three standard axioms, no reachable sorryAx) and a planted-defect
+  tamper battery.
